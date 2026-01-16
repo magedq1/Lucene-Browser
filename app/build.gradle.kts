@@ -31,9 +31,10 @@ dependencies {
     implementation(libs.guava)
 
     // Apache Lucene
-    implementation("org.apache.lucene:lucene-core:8.11.3")
+    implementation("org.apache.lucene:lucene-core:9.12.3")
     implementation("org.apache.lucene:lucene-analyzers-common:8.11.3")
-    implementation("org.apache.lucene:lucene-queryparser:8.11.3")
+    implementation("org.apache.lucene:lucene-queryparser:9.12.3")
+    implementation("org.apache.lucene:lucene-backward-codecs:9.12.3")
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
